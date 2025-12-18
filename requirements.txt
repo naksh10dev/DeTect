@@ -1,0 +1,6 @@
+Flask==3.0.0
+torch
+torch-geometric
+numpy
+gunicorn
+# graynet  <-- We might need this later, but let's start clean.

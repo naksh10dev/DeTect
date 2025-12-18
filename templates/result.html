@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DeTect | Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="detect-card">
+        <div class="logo-text">Results.</div>
+        <p style="color: #94a3b8; margin-bottom: 2rem;">GNN Diagnostic Output</p>
+        
+        <div style="background: #0f172a; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h2 style="color: #3b82f6; margin: 0;">{{ data.diagnosis }}</h2>
+            <p style="color: #f8fafc; font-size: 1.2rem; margin: 10px 0;">Confidence: {{ data.confidence }}</p>
+        </div>
+        
+        <p style="color: #94a3b8; font-size: 0.85rem; margin-bottom: 20px;">{{ data.details }}</p>
+        
+        <a href="/" class="upload-btn" style="text-decoration: none; display: inline-block;">Analyze New Scan</a>
+    </div>
+</body>
+</html>

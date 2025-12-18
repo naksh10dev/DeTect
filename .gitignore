@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Application Data
+static/uploads/*
+
+# Editor Settings
+.vscode/

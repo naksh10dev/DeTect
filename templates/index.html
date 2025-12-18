@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DeTect | AI Neurological Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="detect-card">
+        <div class="logo-text">DeTect.</div>
+        <p style="color: #94a3b8; margin-bottom: 2rem;">Next-Gen GNN Screening for AD & FTD</p>
+        
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <input type="file" name="file" style="margin-bottom: 1.5rem; width: 100%; color: #94a3b8;" required>
+            <button type="submit" class="upload-btn">Run AI Analysis</button>
+        </form>
+        
+        <div style="margin-top: 1.5rem; font-size: 0.85rem;">
+            <a href="{{ url_for('faq') }}" style="color: #60a5fa; text-decoration: none;">How the GNN model works?</a>
+        </div>
+    </div>
+</body>
+</html>
